@@ -1,6 +1,3 @@
-# hybrid-server-lab
-Hybrid Windows/Linux server administration lab: hardening, automation, and documentation
-cat > README.md <<'EOF'
 # Hybrid Server Lab: Rocky Linux 10 STIG Hardening
 
 Hardening a Rocky Linux 10 server toward the **DISA STIG for RHEL 10 (V1R3)**, automated with **Ansible**, measured before and after with **OpenSCAP**, and mapped to **NIST SP 800-53** controls.
@@ -63,4 +60,3 @@ ansible-playbook harden.yml -K           # apply
 - **Separate disk partitions:** require a reinstall
 - **FIPS 140-2 rules:** cannot pass on Rocky Linux, which is not FIPS-validated
 - **Windows Server half of the lab:** planned
-EOF
