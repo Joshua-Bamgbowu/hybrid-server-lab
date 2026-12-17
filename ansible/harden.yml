@@ -1,0 +1,140 @@
+---
+- name: Harden Rocky Linux 10 toward the DISA STIG
+  hosts: lab
+  become: true
+
+  vars:
+    sysctl_settings:
+      net.ipv4.conf.all.accept_redirects: "0"
+      net.ipv4.conf.default.accept_redirects: "0"
+      net.ipv4.conf.all.send_redirects: "0"
+      net.ipv4.conf.default.send_redirects: "0"
+      net.ipv4.conf.all.accept_source_route: "0"
+      net.ipv4.conf.all.rp_filter: "1"
+      net.ipv4.conf.default.rp_filter: "1"
+      net.ipv4.conf.all.log_martians: "1"
+      net.ipv4.conf.default.log_martians: "1"
+      net.ipv4.conf.all.forwarding: "0"
+      net.ipv4.icmp_echo_ignore_broadcasts: "1"
+      net.ipv4.icmp_ignore_bogus_error_responses: "1"
+      net.ipv4.tcp_syncookies: "1"
+      net.ipv6.conf.all.accept_ra: "0"
+      net.ipv6.conf.default.accept_ra: "0"
+      net.ipv6.conf.all.accept_redirects: "0"
+      net.ipv6.conf.default.accept_redirects: "0"
+      net.ipv6.conf.all.accept_source_route: "0"
+      net.ipv6.conf.default.accept_source_route: "0"
+      net.ipv6.conf.all.forwarding: "0"
+      kernel.dmesg_restrict: "1"
+      kernel.perf_event_paranoid: "2"
+      kernel.unprivileged_bpf_disabled: "1"
+      net.core.bpf_jit_harden: "2"
+      kernel.yama.ptrace_scope: "1"
+      kernel.kexec_load_disabled: "1"
+      kernel.randomize_va_space: "2"
+
+  tasks:
+    - name: Install security tools
+      ansible.builtin.dnf:
+        name:
+          - policycoreutils-python-utils
+          - aide
+          - gnutls-utils
+          - nss-tools
+          - rsyslog-gnutls
+        state: present
+
+    - name: Write SSH hardening settings
+      ansible.builtin.copy:
+        dest: /etc/ssh/sshd_config.d/00-stig-hardening.conf
+        owner: root
+        group: root
+        mode: "0600"
+        content: |
+          PermitRootLogin no
+          PermitEmptyPasswords no
+          PubkeyAuthentication yes
+          ClientAliveInterval 600
+          ClientAliveCountMax 1
+          X11Forwarding no
+          LogLevel VERBOSE
+          GSSAPIAuthentication no
+          KerberosAuthentication no
+          HostbasedAuthentication no
+          IgnoreRhosts yes
+          IgnoreUserKnownHosts yes
+          PermitUserEnvironment no
+          StrictModes yes
+          PrintLastLog yes
+          X11UseLocalhost yes
+          RekeyLimit 1G 1h
+      notify: Restart sshd
+
+    - name: Check SSH settings for errors before any restart
+      ansible.builtin.command: sshd -t
+      changed_when: false
+
+    - name: Firewall allows SSH
+      ansible.posix.firewalld:
+        service: ssh
+        permanent: true
+        immediate: true
+        state: enabled
+
+    - name: Firewall blocks services we do not use
+      ansible.posix.firewalld:
+        service: "{{ item }}"
+        permanent: true
+        immediate: true
+        state: disabled
+      loop:
+        - cockpit
+        - dhcpv6-client
+
+    - name: SELinux stays enforcing
+      ansible.posix.selinux:
+        policy: targeted
+        state: enforcing
+
+    - name: Kernel and network hardening
+      ansible.posix.sysctl:
+        name: "{{ item.key }}"
+        value: "{{ item.value }}"
+        sysctl_file: /etc/sysctl.d/99-stig-hardening.conf
+        reload: true
+      loop: "{{ sysctl_settings | dict2items }}"
+
+    - name: Disable Ctrl+Alt+Delete reboot (replace Rocky's link with a mask)
+      ansible.builtin.file:
+        src: /dev/null
+        dest: /etc/systemd/system/ctrl-alt-del.target
+        state: link
+        force: true
+
+    - name: Disable the debug shell
+      ansible.builtin.systemd:
+        name: debug-shell.service
+        masked: true
+        daemon_reload: true
+
+    - name: Make sure the systemd override folder exists
+      ansible.builtin.file:
+        path: /etc/systemd/system.conf.d
+        state: directory
+        mode: "0755"
+
+    - name: Ignore repeated Ctrl+Alt+Delete presses
+      ansible.builtin.copy:
+        dest: /etc/systemd/system.conf.d/stig-ctrlaltdel.conf
+        owner: root
+        group: root
+        mode: "0644"
+        content: |
+          [Manager]
+          CtrlAltDelBurstAction=none
+
+  handlers:
+    - name: Restart sshd
+      ansible.builtin.service:
+        name: sshd
+        state: restarted

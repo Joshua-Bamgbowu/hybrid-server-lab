@@ -1,0 +1,1887 @@
+--- Starting Evaluation ---
+
+Title	Install AIDE
+Rule	xccdf_org.ssgproject.content_rule_package_aide_installed
+Result	fail
+
+Title	Build and Test AIDE Database
+Rule	xccdf_org.ssgproject.content_rule_aide_build_database
+Result	fail
+
+Title	Configure AIDE to Verify the Audit Tools
+Rule	xccdf_org.ssgproject.content_rule_aide_check_audit_tools
+Result	fail
+
+Title	Configure Notification of Post-AIDE Scan Details
+Rule	xccdf_org.ssgproject.content_rule_aide_scan_notification
+Result	notapplicable
+
+Title	Configure AIDE to Use FIPS 140-2 for Validating Hashes
+Rule	xccdf_org.ssgproject.content_rule_aide_use_fips_hashes
+Result	fail
+
+Title	Configure AIDE to Verify Access Control Lists (ACLs)
+Rule	xccdf_org.ssgproject.content_rule_aide_verify_acls
+Result	fail
+
+Title	Configure AIDE to Verify Extended Attributes
+Rule	xccdf_org.ssgproject.content_rule_aide_verify_ext_attributes
+Result	fail
+
+Title	Audit Tools Must Be Group-owned by Root
+Rule	xccdf_org.ssgproject.content_rule_file_audit_tools_group_ownership
+Result	pass
+
+Title	Audit Tools Must Be Owned by Root
+Rule	xccdf_org.ssgproject.content_rule_file_audit_tools_ownership
+Result	pass
+
+Title	Audit Tools Must Have a Mode of 0755 or Less Permissive
+Rule	xccdf_org.ssgproject.content_rule_file_audit_tools_permissions
+Result	pass
+
+Title	Set kernel parameter 'crypto.fips_enabled' to 1
+Rule	xccdf_org.ssgproject.content_rule_sysctl_crypto_fips_enabled
+Result	fail
+
+Title	Install crypto-policies package
+Rule	xccdf_org.ssgproject.content_rule_package_crypto-policies_installed
+Result	pass
+
+Title	Configure BIND to use System Crypto Policy
+Rule	xccdf_org.ssgproject.content_rule_configure_bind_crypto_policy
+Result	notapplicable
+
+Title	Configure System Cryptography Policy
+Rule	xccdf_org.ssgproject.content_rule_configure_crypto_policy
+Result	fail
+
+Title	Configure Libreswan to use System Crypto Policy
+Rule	xccdf_org.ssgproject.content_rule_configure_libreswan_crypto_policy
+Result	notapplicable
+
+Title	Configure OpenSSL library to use System Crypto Policy
+Rule	xccdf_org.ssgproject.content_rule_configure_openssl_crypto_policy
+Result	notapplicable
+
+Title	Ensure System Cryptographic Policy Is Not Overridden
+Rule	xccdf_org.ssgproject.content_rule_crypto_policy_not_overridden
+Result	notchecked
+
+Title	Configure SSH Client to Use FIPS 140 Validated Ciphers: openssh.config
+Rule	xccdf_org.ssgproject.content_rule_harden_sshd_ciphers_openssh_conf_crypto_policy
+Result	fail
+
+Title	Configure SSH Server to Use FIPS 140-2 Validated Ciphers: opensshserver.config
+Rule	xccdf_org.ssgproject.content_rule_harden_sshd_ciphers_opensshserver_conf_crypto_policy
+Result	fail
+
+Title	Configure SSH Client to Use FIPS 140-2 Validated MACs: openssh.config
+Rule	xccdf_org.ssgproject.content_rule_harden_sshd_macs_openssh_conf_crypto_policy
+Result	fail
+
+Title	Configure SSH Server to Use FIPS 140-2 Validated MACs: opensshserver.config
+Rule	xccdf_org.ssgproject.content_rule_harden_sshd_macs_opensshserver_conf_crypto_policy
+Result	fail
+
+Title	The Installed Operating System Is Vendor Supported
+Rule	xccdf_org.ssgproject.content_rule_installed_OS_is_vendor_supported
+Result	fail
+
+Title	Encrypt Partitions
+Rule	xccdf_org.ssgproject.content_rule_encrypt_partitions
+Result	notchecked
+
+Title	Ensure /home Located On Separate Partition
+Rule	xccdf_org.ssgproject.content_rule_partition_for_home
+Result	fail
+
+Title	Ensure /tmp Located On Separate Partition
+Rule	xccdf_org.ssgproject.content_rule_partition_for_tmp
+Result	fail
+
+Title	Ensure /var Located On Separate Partition
+Rule	xccdf_org.ssgproject.content_rule_partition_for_var
+Result	fail
+
+Title	Ensure /var/log Located On Separate Partition
+Rule	xccdf_org.ssgproject.content_rule_partition_for_var_log
+Result	fail
+
+Title	Ensure /var/log/audit Located On Separate Partition
+Rule	xccdf_org.ssgproject.content_rule_partition_for_var_log_audit
+Result	fail
+
+Title	Ensure /var/tmp Located On Separate Partition
+Rule	xccdf_org.ssgproject.content_rule_partition_for_var_tmp
+Result	fail
+
+Title	Remove the GDM Package Group
+Rule	xccdf_org.ssgproject.content_rule_package_gdm_removed
+Result	notapplicable
+
+Title	Make sure that the dconf databases are up-to-date with regards to respective keyfiles
+Rule	xccdf_org.ssgproject.content_rule_dconf_db_up_to_date
+Result	notapplicable
+
+Title	Disable the GNOME3 Login Restart and Shutdown Buttons
+Rule	xccdf_org.ssgproject.content_rule_dconf_gnome_disable_restart_shutdown
+Result	notapplicable
+
+Title	Disable the GNOME3 Login User List
+Rule	xccdf_org.ssgproject.content_rule_dconf_gnome_disable_user_list
+Result	notapplicable
+
+Title	Enable the GNOME3 Screen Locking On Smartcard Removal
+Rule	xccdf_org.ssgproject.content_rule_dconf_gnome_lock_screen_on_smartcard_removal
+Result	notapplicable
+
+Title	Disable GDM Automatic Login
+Rule	xccdf_org.ssgproject.content_rule_gnome_gdm_disable_automatic_login
+Result	notapplicable
+
+Title	Disable GNOME3 Automount Opening
+Rule	xccdf_org.ssgproject.content_rule_dconf_gnome_disable_automount_open
+Result	notapplicable
+
+Title	Disable GNOME3 Automount running
+Rule	xccdf_org.ssgproject.content_rule_dconf_gnome_disable_autorun
+Result	notapplicable
+
+Title	Set GNOME3 Screensaver Inactivity Timeout
+Rule	xccdf_org.ssgproject.content_rule_dconf_gnome_screensaver_idle_delay
+Result	notapplicable
+
+Title	Set GNOME3 Screensaver Lock Delay After Activation Period
+Rule	xccdf_org.ssgproject.content_rule_dconf_gnome_screensaver_lock_delay
+Result	notapplicable
+
+Title	Enable GNOME3 Screensaver Lock After Idle Period
+Rule	xccdf_org.ssgproject.content_rule_dconf_gnome_screensaver_lock_enabled
+Result	notapplicable
+
+Title	Ensure Users Cannot Change GNOME3 Screensaver Lock After Idle Period
+Rule	xccdf_org.ssgproject.content_rule_dconf_gnome_screensaver_lock_locked
+Result	notapplicable
+
+Title	Implement Blank Screensaver
+Rule	xccdf_org.ssgproject.content_rule_dconf_gnome_screensaver_mode_blank
+Result	notapplicable
+
+Title	Ensure Users Cannot Change GNOME3 Screensaver Settings
+Rule	xccdf_org.ssgproject.content_rule_dconf_gnome_screensaver_user_locks
+Result	notapplicable
+
+Title	Ensure Users Cannot Change GNOME3 Session Idle Settings
+Rule	xccdf_org.ssgproject.content_rule_dconf_gnome_session_idle_user_locks
+Result	notapplicable
+
+Title	Disable Ctrl-Alt-Del Reboot Key Sequence in GNOME3
+Rule	xccdf_org.ssgproject.content_rule_dconf_gnome_disable_ctrlaltdel_reboot
+Result	notapplicable
+
+Title	Install sudo Package
+Rule	xccdf_org.ssgproject.content_rule_package_sudo_installed
+Result	pass
+
+Title	Ensure Users Re-Authenticate for Privilege Escalation - sudo !authenticate
+Rule	xccdf_org.ssgproject.content_rule_sudo_remove_no_authenticate
+Result	pass
+
+Title	Ensure Users Re-Authenticate for Privilege Escalation - sudo NOPASSWD
+Rule	xccdf_org.ssgproject.content_rule_sudo_remove_nopasswd
+Result	pass
+
+Title	Require Re-Authentication When Using the sudo Command
+Rule	xccdf_org.ssgproject.content_rule_sudo_require_reauthentication
+Result	fail
+
+Title	The operating system must restrict privilege elevation to authorized personnel
+Rule	xccdf_org.ssgproject.content_rule_sudo_restrict_privilege_elevation_to_authorized
+Result	pass
+
+Title	Ensure invoking users password for privilege escalation when using sudo
+Rule	xccdf_org.ssgproject.content_rule_sudoers_validate_passwd
+Result	fail
+
+Title	Ensure gnutls-utils is installed
+Rule	xccdf_org.ssgproject.content_rule_package_gnutls-utils_installed
+Result	fail
+
+Title	Ensure nss-tools is installed
+Rule	xccdf_org.ssgproject.content_rule_package_nss-tools_installed
+Result	fail
+
+Title	Install sequoia-sq Package
+Rule	xccdf_org.ssgproject.content_rule_package_sequoia-sq_installed
+Result	fail
+
+Title	Install subscription-manager Package
+Rule	xccdf_org.ssgproject.content_rule_package_subscription-manager_installed
+Result	fail
+
+Title	Uninstall gssproxy Package
+Rule	xccdf_org.ssgproject.content_rule_package_gssproxy_removed
+Result	pass
+
+Title	Uninstall tuned Package
+Rule	xccdf_org.ssgproject.content_rule_package_tuned_removed
+Result	pass
+
+Title	Ensure dnf Removes Previous Package Versions
+Rule	xccdf_org.ssgproject.content_rule_clean_components_post_updating
+Result	pass
+
+Title	Ensure gpgcheck Is Enabled for All Package Repositories
+Rule	xccdf_org.ssgproject.content_rule_enable_gpgcheck_for_all_repositories
+Result	pass
+
+Title	Ensure gpgcheck Enabled In Main dnf Configuration
+Rule	xccdf_org.ssgproject.content_rule_ensure_gpgcheck_globally_activated
+Result	pass
+
+Title	Ensure gpgcheck Enabled for Local Packages
+Rule	xccdf_org.ssgproject.content_rule_ensure_gpgcheck_local_packages
+Result	fail
+
+Title	Ensure Red Hat GPG Key Installed
+Rule	xccdf_org.ssgproject.content_rule_ensure_redhat_gpgkey_installed
+Result	fail
+
+Title	Modify the System Login Banner
+Rule	xccdf_org.ssgproject.content_rule_banner_etc_issue
+Result	fail
+
+Title	Enable GNOME3 Login Warning Banner
+Rule	xccdf_org.ssgproject.content_rule_dconf_gnome_banner_enabled
+Result	notapplicable
+
+Title	Set the GNOME3 Login Warning Banner Text
+Rule	xccdf_org.ssgproject.content_rule_dconf_gnome_login_banner_text
+Result	notapplicable
+
+Title	Disallow Configuration to Bypass Password Requirements for Privilege Escalation
+Rule	xccdf_org.ssgproject.content_rule_disallow_bypass_password_sudo
+Result	pass
+
+Title	Configure the Use of the pam_faillock.so Module in the /etc/pam.d/password-auth File.
+Rule	xccdf_org.ssgproject.content_rule_account_password_pam_faillock_password_auth
+Result	fail
+
+Title	Configure the Use of the pam_faillock.so Module in the /etc/pam.d/system-auth File.
+Rule	xccdf_org.ssgproject.content_rule_account_password_pam_faillock_system_auth
+Result	fail
+
+Title	An SELinux Context must be configured for the pam_faillock.so records directory
+Rule	xccdf_org.ssgproject.content_rule_account_password_selinux_faillock_dir
+Result	pass
+
+Title	Account Lockouts Must Be Logged
+Rule	xccdf_org.ssgproject.content_rule_accounts_passwords_pam_faillock_audit
+Result	fail
+
+Title	Lock Accounts After Failed Password Attempts
+Rule	xccdf_org.ssgproject.content_rule_accounts_passwords_pam_faillock_deny
+Result	fail
+
+Title	Configure the root Account for Failed Password Attempts
+Rule	xccdf_org.ssgproject.content_rule_accounts_passwords_pam_faillock_deny_root
+Result	fail
+
+Title	Lock Accounts Must Persist
+Rule	xccdf_org.ssgproject.content_rule_accounts_passwords_pam_faillock_dir
+Result	fail
+
+Title	Set Interval For Counting Failed Password Attempts
+Rule	xccdf_org.ssgproject.content_rule_accounts_passwords_pam_faillock_interval
+Result	fail
+
+Title	Set Lockout Time for Failed Password Attempts
+Rule	xccdf_org.ssgproject.content_rule_accounts_passwords_pam_faillock_unlock_time
+Result	fail
+
+Title	Ensure PAM Enforces Password Requirements - Minimum Digit Characters
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_pam_dcredit
+Result	fail
+
+Title	Ensure PAM Enforces Password Requirements - Prevent the Use of Dictionary Words
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_pam_dictcheck
+Result	fail
+
+Title	Ensure PAM Enforces Password Requirements - Minimum Different Characters
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_pam_difok
+Result	fail
+
+Title	Ensure PAM Enforces Password Requirements - Enforce for root User
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_pam_enforce_root
+Result	fail
+
+Title	Ensure PAM Enforces Password Requirements - Minimum Lowercase Characters
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_pam_lcredit
+Result	fail
+
+Title	Ensure PAM Enforces Password Requirements - Maximum Consecutive Repeating Characters from Same Character Class
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_pam_maxclassrepeat
+Result	fail
+
+Title	Set Password Maximum Consecutive Repeating Characters
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_pam_maxrepeat
+Result	fail
+
+Title	Ensure PAM Enforces Password Requirements - Minimum Different Categories
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_pam_minclass
+Result	fail
+
+Title	Ensure PAM Enforces Password Requirements - Minimum Length
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_pam_minlen
+Result	fail
+
+Title	Ensure PAM Enforces Password Requirements - Minimum Special Characters
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_pam_ocredit
+Result	fail
+
+Title	Ensure PAM password complexity module is enabled in password-auth
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_pam_pwquality_password_auth
+Result	pass
+
+Title	Ensure PAM Enforces Password Requirements - Authentication Retry Prompts Permitted Per-Session in /etc/security/pwquality.conf
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_pam_pwquality_retry
+Result	fail
+
+Title	Ensure PAM password complexity module is enabled in system-auth
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_pam_pwquality_system_auth
+Result	fail
+
+Title	Ensure PAM Enforces Password Requirements - Minimum Uppercase Characters
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_pam_ucredit
+Result	fail
+
+Title	Set Password Hashing Algorithm in /etc/libuser.conf
+Rule	xccdf_org.ssgproject.content_rule_set_password_hashing_algorithm_libuserconf
+Result	notapplicable
+
+Title	Set Password Hashing Algorithm in /etc/login.defs
+Rule	xccdf_org.ssgproject.content_rule_set_password_hashing_algorithm_logindefs
+Result	fail
+
+Title	Set PAM Password Hashing Algorithm - password-auth
+Rule	xccdf_org.ssgproject.content_rule_set_password_hashing_algorithm_passwordauth
+Result	fail
+
+Title	Set PAM Password Hashing Algorithm - system-auth
+Rule	xccdf_org.ssgproject.content_rule_set_password_hashing_algorithm_systemauth
+Result	fail
+
+Title	Disable debug-shell SystemD Service
+Rule	xccdf_org.ssgproject.content_rule_service_debug-shell_disabled
+Result	fail
+
+Title	Disable Ctrl-Alt-Del Burst Action
+Rule	xccdf_org.ssgproject.content_rule_disable_ctrlaltdel_burstaction
+Result	fail
+
+Title	Disable Ctrl-Alt-Del Reboot Activation
+Rule	xccdf_org.ssgproject.content_rule_disable_ctrlaltdel_reboot
+Result	fail
+
+Title	Verify that Interactive Boot is Disabled
+Rule	xccdf_org.ssgproject.content_rule_grub2_disable_interactive_boot
+Result	pass
+
+Title	Require Authentication for Emergency Systemd Target
+Rule	xccdf_org.ssgproject.content_rule_require_emergency_target_auth
+Result	pass
+
+Title	Require Authentication for Single User Mode
+Rule	xccdf_org.ssgproject.content_rule_require_singleuser_auth
+Result	pass
+
+Title	Install the opensc Package For Multifactor Authentication
+Rule	xccdf_org.ssgproject.content_rule_package_opensc_installed
+Result	fail
+
+Title	Install the pcsc-lite-ccid package
+Rule	xccdf_org.ssgproject.content_rule_package_pcsc-lite-ccid_installed
+Result	fail
+
+Title	Install the pcsc-lite package
+Rule	xccdf_org.ssgproject.content_rule_package_pcsc-lite_installed
+Result	fail
+
+Title	Install Smart Card Packages For Multifactor Authentication
+Rule	xccdf_org.ssgproject.content_rule_install_smartcard_packages
+Result	fail
+
+Title	Configure opensc Smart Card Drivers
+Rule	xccdf_org.ssgproject.content_rule_configure_opensc_card_drivers
+Result	fail
+
+Title	Enable the pcscd Socket
+Rule	xccdf_org.ssgproject.content_rule_socket_pcscd_enabled
+Result	fail
+
+Title	Ensure All Accounts on the System Have Unique User IDs
+Rule	xccdf_org.ssgproject.content_rule_account_unique_id
+Result	pass
+
+Title	Only Authorized Local User Accounts Exist on Operating System
+Rule	xccdf_org.ssgproject.content_rule_accounts_authorized_local_users
+Result	fail
+
+Title	Ensure All Groups on the System Have Unique Group ID
+Rule	xccdf_org.ssgproject.content_rule_group_unique_id
+Result	pass
+
+Title	Set Account Expiration Following Inactivity
+Rule	xccdf_org.ssgproject.content_rule_account_disable_post_pw_expiration
+Result	fail
+
+Title	Assign Expiration Date to Temporary Accounts
+Rule	xccdf_org.ssgproject.content_rule_account_temp_expire_date
+Result	notchecked
+
+Title	Set Password Maximum Age
+Rule	xccdf_org.ssgproject.content_rule_accounts_maximum_age_login_defs
+Result	fail
+
+Title	Set Password Minimum Age
+Rule	xccdf_org.ssgproject.content_rule_accounts_minimum_age_login_defs
+Result	fail
+
+Title	Set Existing Passwords Maximum Age
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_set_max_life_existing
+Result	fail
+
+Title	Set Existing Passwords Minimum Age
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_set_min_life_existing
+Result	fail
+
+Title	Verify All Account Password Hashes are Shadowed with SHA512
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_all_shadowed_sha512
+Result	fail
+
+Title	Set number of Password Hashing Rounds - password-auth
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_pam_unix_rounds_password_auth
+Result	fail
+
+Title	Set number of Password Hashing Rounds - system-auth
+Rule	xccdf_org.ssgproject.content_rule_accounts_password_pam_unix_rounds_system_auth
+Result	fail
+
+Title	All GIDs referenced in /etc/passwd must be defined in /etc/group
+Rule	xccdf_org.ssgproject.content_rule_gid_passwd_group_same
+Result	pass
+
+Title	Prevent Login to Accounts With Empty Password
+Rule	xccdf_org.ssgproject.content_rule_no_empty_passwords
+Result	fail
+
+Title	Ensure There Are No Accounts With Blank or Null Passwords
+Rule	xccdf_org.ssgproject.content_rule_no_empty_passwords_etc_shadow
+Result	pass
+
+Title	Verify Only Root Has UID 0
+Rule	xccdf_org.ssgproject.content_rule_accounts_no_uid_except_zero
+Result	pass
+
+Title	Ensure that System Accounts Do Not Run a Shell Upon Login
+Rule	xccdf_org.ssgproject.content_rule_no_shelllogin_for_systemaccounts
+Result	pass
+
+Title	Enforce usage of pam_wheel for su authentication
+Rule	xccdf_org.ssgproject.content_rule_use_pam_wheel_for_su
+Result	fail
+
+Title	Ensure Home Directories are Created for New Users
+Rule	xccdf_org.ssgproject.content_rule_accounts_have_homedir_login_defs
+Result	pass
+
+Title	Ensure the Logon Failure Delay is Set Correctly in login.defs
+Rule	xccdf_org.ssgproject.content_rule_accounts_logon_fail_delay
+Result	fail
+
+Title	Limit the Number of Concurrent Login Sessions Allowed Per User
+Rule	xccdf_org.ssgproject.content_rule_accounts_max_concurrent_login_sessions
+Result	fail
+
+Title	Set Interactive Session Timeout
+Rule	xccdf_org.ssgproject.content_rule_accounts_tmout
+Result	fail
+
+Title	User Initialization Files Must Not Run World-Writable Programs
+Rule	xccdf_org.ssgproject.content_rule_accounts_user_dot_no_world_writable_programs
+Result	pass
+
+Title	Ensure that Users Path Contains Only Local Directories
+Rule	xccdf_org.ssgproject.content_rule_accounts_user_home_paths_only
+Result	notchecked
+
+Title	All Interactive Users Must Have A Home Directory Defined
+Rule	xccdf_org.ssgproject.content_rule_accounts_user_interactive_home_directory_defined
+Result	pass
+
+Title	All Interactive Users Home Directories Must Exist
+Rule	xccdf_org.ssgproject.content_rule_accounts_user_interactive_home_directory_exists
+Result	pass
+
+Title	All Interactive User Home Directories Must Be Group-Owned By The Primary Group
+Rule	xccdf_org.ssgproject.content_rule_file_groupownership_home_directories
+Result	pass
+
+Title	Ensure All User Initialization Files Have Mode 0740 Or Less Permissive
+Rule	xccdf_org.ssgproject.content_rule_file_permission_user_init_files
+Result	fail
+
+Title	All Interactive User Home Directories Must Have mode 0750 Or Less Permissive
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_home_directories
+Result	pass
+
+Title	Ensure the Default Bash Umask is Set Correctly
+Rule	xccdf_org.ssgproject.content_rule_accounts_umask_etc_bashrc
+Result	fail
+
+Title	Ensure the Default C Shell Umask is Set Correctly
+Rule	xccdf_org.ssgproject.content_rule_accounts_umask_etc_csh_cshrc
+Result	notapplicable
+
+Title	Ensure the Default Umask is Set Correctly in login.defs
+Rule	xccdf_org.ssgproject.content_rule_accounts_umask_etc_login_defs
+Result	fail
+
+Title	Ensure the Default Umask is Set Correctly in /etc/profile
+Rule	xccdf_org.ssgproject.content_rule_accounts_umask_etc_profile
+Result	fail
+
+Title	Ensure the Default Umask is Set Correctly For Interactive Users
+Rule	xccdf_org.ssgproject.content_rule_accounts_umask_interactive_users
+Result	pass
+
+Title	The system must booted with init_on_free=1
+Rule	xccdf_org.ssgproject.content_rule_grub2_init_on_free
+Result	fail
+
+Title	Enable Kernel Page-Table Isolation (KPTI)
+Rule	xccdf_org.ssgproject.content_rule_grub2_pti_argument
+Result	fail
+
+Title	Disable vsyscalls
+Rule	xccdf_org.ssgproject.content_rule_grub2_vsyscall_argument
+Result	notapplicable
+
+Title	Verify /boot/grub2/grub.cfg Group Ownership
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_grub2_cfg
+Result	pass
+
+Title	Verify /boot/grub2/grub.cfg User Ownership
+Rule	xccdf_org.ssgproject.content_rule_file_owner_grub2_cfg
+Result	pass
+
+Title	Set the Boot Loader Admin Username to a Non-Default Value
+Rule	xccdf_org.ssgproject.content_rule_grub2_admin_username
+Result	fail
+
+Title	Set Boot Loader Password in grub2
+Rule	xccdf_org.ssgproject.content_rule_grub2_password
+Result	fail
+
+Title	Ensure rsyslog-gnutls is installed
+Rule	xccdf_org.ssgproject.content_rule_package_rsyslog-gnutls_installed
+Result	fail
+
+Title	Ensure rsyslog is Installed
+Rule	xccdf_org.ssgproject.content_rule_package_rsyslog_installed
+Result	pass
+
+Title	Enable rsyslog Service
+Rule	xccdf_org.ssgproject.content_rule_service_rsyslog_enabled
+Result	pass
+
+Title	Ensure cron Is Logging To Rsyslog
+Rule	xccdf_org.ssgproject.content_rule_rsyslog_cron_logging
+Result	pass
+
+Title	Ensure Rsyslog omfwd Action Authenticates Remote Logging Server
+Rule	xccdf_org.ssgproject.content_rule_rsyslog_omfwd_authmode
+Result	pass
+
+Title	Ensure Rsyslog omfwd Action Defines Explicit TLS Stream Driver
+Rule	xccdf_org.ssgproject.content_rule_rsyslog_omfwd_streamdriver
+Result	pass
+
+Title	Ensure Rsyslog omfwd Action Enables TLS Encryption
+Rule	xccdf_org.ssgproject.content_rule_rsyslog_omfwd_tls
+Result	pass
+
+Title	Ensure remote access methods are monitored in Rsyslog
+Rule	xccdf_org.ssgproject.content_rule_rsyslog_remote_access_monitoring
+Result	fail
+
+Title	Enable systemd-journald Service
+Rule	xccdf_org.ssgproject.content_rule_service_systemd-journald_enabled
+Result	pass
+
+Title	Ensure rsyslog Does Not Accept Remote Messages Unless Acting As Log Server
+Rule	xccdf_org.ssgproject.content_rule_rsyslog_nolisten
+Result	pass
+
+Title	Ensure Logs Sent To Remote Host
+Rule	xccdf_org.ssgproject.content_rule_rsyslog_remote_loghost
+Result	fail
+
+Title	Configure Multiple DNS Servers in /etc/resolv.conf
+Rule	xccdf_org.ssgproject.content_rule_network_configure_name_resolution
+Result	fail
+
+Title	Ensure System is Not Acting as a Network Sniffer
+Rule	xccdf_org.ssgproject.content_rule_network_sniffer_disabled
+Result	pass
+
+Title	Configure Firewalld to Use the Nftables Backend
+Rule	xccdf_org.ssgproject.content_rule_firewalld-backend
+Result	pass
+
+Title	Install firewalld Package
+Rule	xccdf_org.ssgproject.content_rule_package_firewalld_installed
+Result	pass
+
+Title	Verify firewalld Enabled
+Rule	xccdf_org.ssgproject.content_rule_service_firewalld_enabled
+Result	pass
+
+Title	Configure the Firewalld Ports
+Rule	xccdf_org.ssgproject.content_rule_configure_firewalld_ports
+Result	notchecked
+
+Title	Firewalld Must Employ a Deny-all, Allow-by-exception Policy for Allowing Connections to Other Systems
+Rule	xccdf_org.ssgproject.content_rule_configured_firewalld_default_deny
+Result	notchecked
+
+Title	Install libreswan Package
+Rule	xccdf_org.ssgproject.content_rule_package_libreswan_installed
+Result	fail
+
+Title	Verify Any Configured IPSec Tunnel Connections
+Rule	xccdf_org.ssgproject.content_rule_libreswan_approved_tunnels
+Result	notchecked
+
+Title	Configure Accepting Router Advertisements on All IPv6 Interfaces
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_all_accept_ra
+Result	fail
+
+Title	Disable Accepting ICMP Redirects for All IPv6 Interfaces
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_all_accept_redirects
+Result	fail
+
+Title	Disable Kernel Parameter for Accepting Source-Routed Packets on all IPv6 Interfaces
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_all_accept_source_route
+Result	fail
+
+Title	Disable Kernel Parameter for IPv6 Forwarding
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_all_forwarding
+Result	fail
+
+Title	Disable Accepting Router Advertisements on all IPv6 Interfaces by Default
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_default_accept_ra
+Result	fail
+
+Title	Disable Kernel Parameter for Accepting ICMP Redirects by Default on IPv6 Interfaces
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_default_accept_redirects
+Result	fail
+
+Title	Disable Kernel Parameter for Accepting Source-Routed Packets on IPv6 Interfaces by Default
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_default_accept_source_route
+Result	fail
+
+Title	Disable Accepting ICMP Redirects for All IPv4 Interfaces
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_all_accept_redirects
+Result	fail
+
+Title	Disable Kernel Parameter for Accepting Source-Routed Packets on all IPv4 Interfaces
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_all_accept_source_route
+Result	fail
+
+Title	Disable Kernel Parameter for IPv4 Forwarding on all IPv4 Interfaces
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_all_forwarding
+Result	fail
+
+Title	Enable Kernel Parameter to Log Martian Packets on all IPv4 Interfaces
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_all_log_martians
+Result	fail
+
+Title	Enable Kernel Parameter to Use Reverse Path Filtering on all IPv4 Interfaces
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_all_rp_filter
+Result	fail
+
+Title	Disable Kernel Parameter for Accepting ICMP Redirects by Default on IPv4 Interfaces
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_default_accept_redirects
+Result	fail
+
+Title	Disable Kernel Parameter for Accepting Source-Routed Packets on IPv4 Interfaces by Default
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_default_accept_source_route
+Result	pass
+
+Title	Enable Kernel Parameter to Log Martian Packets on all IPv4 Interfaces by Default
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_default_log_martians
+Result	fail
+
+Title	Enable Kernel Parameter to Use Reverse Path Filtering on all IPv4 Interfaces by Default
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_default_rp_filter
+Result	fail
+
+Title	Enable Kernel Parameter to Ignore ICMP Broadcast Echo Requests on IPv4 Interfaces
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_icmp_echo_ignore_broadcasts
+Result	fail
+
+Title	Enable Kernel Parameter to Ignore Bogus ICMP Error Responses on IPv4 Interfaces
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_icmp_ignore_bogus_error_responses
+Result	fail
+
+Title	Enable Kernel Parameter to Use TCP Syncookies on Network Interfaces
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_tcp_syncookies
+Result	fail
+
+Title	Disable Kernel Parameter for Sending ICMP Redirects on all IPv4 Interfaces
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_all_send_redirects
+Result	fail
+
+Title	Disable Kernel Parameter for Sending ICMP Redirects on all IPv4 Interfaces by Default
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_default_send_redirects
+Result	fail
+
+Title	Disable CAN Support
+Rule	xccdf_org.ssgproject.content_rule_kernel_module_can_disabled
+Result	fail
+
+Title	Disable SCTP Support
+Rule	xccdf_org.ssgproject.content_rule_kernel_module_sctp_disabled
+Result	fail
+
+Title	Disable TIPC Support
+Rule	xccdf_org.ssgproject.content_rule_kernel_module_tipc_disabled
+Result	fail
+
+Title	Disable Bluetooth Kernel Module
+Rule	xccdf_org.ssgproject.content_rule_kernel_module_bluetooth_disabled
+Result	fail
+
+Title	Deactivate Wireless Network Interfaces
+Rule	xccdf_org.ssgproject.content_rule_wireless_disable_interfaces
+Result	notapplicable
+
+Title	NetworkManager DNS Mode Must Be Must Configured
+Rule	xccdf_org.ssgproject.content_rule_networkmanager_dns_mode
+Result	fail
+
+Title	Ensure All World-Writable Directories Are Owned by root User
+Rule	xccdf_org.ssgproject.content_rule_dir_perms_world_writable_root_owned
+Result	pass
+
+Title	Verify that All World-Writable Directories Have Sticky Bits Set
+Rule	xccdf_org.ssgproject.content_rule_dir_perms_world_writable_sticky_bits
+Result	pass
+
+Title	Ensure All Files Are Owned by a Group
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_ungroupowned
+Result	pass
+
+Title	Ensure All Files Are Owned by a User
+Rule	xccdf_org.ssgproject.content_rule_no_files_unowned_by_user
+Result	pass
+
+Title	Enable Kernel Parameter to Enforce DAC on Hardlinks
+Rule	xccdf_org.ssgproject.content_rule_sysctl_fs_protected_hardlinks
+Result	pass
+
+Title	Enable Kernel Parameter to Enforce DAC on Symlinks
+Rule	xccdf_org.ssgproject.content_rule_sysctl_fs_protected_symlinks
+Result	pass
+
+Title	Verify Group Who Owns Backup group File
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_backup_etc_group
+Result	pass
+
+Title	Verify Group Who Owns Backup gshadow File
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_backup_etc_gshadow
+Result	pass
+
+Title	Verify Group Who Owns Backup passwd File
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_backup_etc_passwd
+Result	pass
+
+Title	Verify User Who Owns Backup shadow File
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_backup_etc_shadow
+Result	pass
+
+Title	Verify Group Who Owns group File
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_etc_group
+Result	pass
+
+Title	Verify Group Who Owns gshadow File
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_etc_gshadow
+Result	pass
+
+Title	Verify Group Who Owns passwd File
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_etc_passwd
+Result	pass
+
+Title	Verify Group Who Owns shadow File
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_etc_shadow
+Result	pass
+
+Title	Verify User Who Owns Backup group File
+Rule	xccdf_org.ssgproject.content_rule_file_owner_backup_etc_group
+Result	pass
+
+Title	Verify User Who Owns Backup gshadow File
+Rule	xccdf_org.ssgproject.content_rule_file_owner_backup_etc_gshadow
+Result	pass
+
+Title	Verify User Who Owns Backup passwd File
+Rule	xccdf_org.ssgproject.content_rule_file_owner_backup_etc_passwd
+Result	pass
+
+Title	Verify Group Who Owns Backup shadow File
+Rule	xccdf_org.ssgproject.content_rule_file_owner_backup_etc_shadow
+Result	pass
+
+Title	Verify User Who Owns group File
+Rule	xccdf_org.ssgproject.content_rule_file_owner_etc_group
+Result	pass
+
+Title	Verify User Who Owns gshadow File
+Rule	xccdf_org.ssgproject.content_rule_file_owner_etc_gshadow
+Result	pass
+
+Title	Verify User Who Owns passwd File
+Rule	xccdf_org.ssgproject.content_rule_file_owner_etc_passwd
+Result	pass
+
+Title	Verify User Who Owns shadow File
+Rule	xccdf_org.ssgproject.content_rule_file_owner_etc_shadow
+Result	pass
+
+Title	Verify Permissions on Backup group File
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_backup_etc_group
+Result	pass
+
+Title	Verify Permissions on Backup gshadow File
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_backup_etc_gshadow
+Result	pass
+
+Title	Verify Permissions on Backup passwd File
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_backup_etc_passwd
+Result	pass
+
+Title	Verify Permissions on Backup shadow File
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_backup_etc_shadow
+Result	pass
+
+Title	Verify Permissions on group File
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_etc_group
+Result	pass
+
+Title	Verify Permissions on gshadow File
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_etc_gshadow
+Result	pass
+
+Title	Verify Permissions on passwd File
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_etc_passwd
+Result	pass
+
+Title	Verify Permissions on shadow File
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_etc_shadow
+Result	pass
+
+Title	Verify Group Who Owns /var/log Directory
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_var_log
+Result	pass
+
+Title	Verify Group Who Owns /var/log/messages File
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_var_log_messages
+Result	pass
+
+Title	Verify User Who Owns /var/log Directory
+Rule	xccdf_org.ssgproject.content_rule_file_owner_var_log
+Result	pass
+
+Title	Verify User Who Owns /var/log/messages File
+Rule	xccdf_org.ssgproject.content_rule_file_owner_var_log_messages
+Result	pass
+
+Title	Verify Permissions on /var/log Directory
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_var_log
+Result	pass
+
+Title	Verify Permissions on /var/log/messages File
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_var_log_messages
+Result	pass
+
+Title	Verify that Shared Library Directories Have Root Group Ownership
+Rule	xccdf_org.ssgproject.content_rule_dir_group_ownership_library_dirs
+Result	pass
+
+Title	Verify that Shared Library Directories Have Root Ownership
+Rule	xccdf_org.ssgproject.content_rule_dir_ownership_library_dirs
+Result	pass
+
+Title	Verify that Shared Library Directories Have Restrictive Permissions
+Rule	xccdf_org.ssgproject.content_rule_dir_permissions_library_dirs
+Result	pass
+
+Title	Verify that system commands files are group owned by root or a system account
+Rule	xccdf_org.ssgproject.content_rule_file_groupownership_system_commands_dirs
+Result	pass
+
+Title	Verify that System Executables Have Root Ownership
+Rule	xccdf_org.ssgproject.content_rule_file_ownership_binary_dirs
+Result	pass
+
+Title	Verify that Shared Library Files Have Root Ownership
+Rule	xccdf_org.ssgproject.content_rule_file_ownership_library_dirs
+Result	pass
+
+Title	Verify that System Executables Have Restrictive Permissions
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_binary_dirs
+Result	pass
+
+Title	Verify that Shared Library Files Have Restrictive Permissions
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_library_dirs
+Result	pass
+
+Title	Verify the system-wide library files in directories
+"/lib", "/lib64", "/usr/lib/" and "/usr/lib64" are group-owned by root.
+Rule	xccdf_org.ssgproject.content_rule_root_permissions_syslibrary_files
+Result	pass
+
+Title	Ensure rootfiles tmpfile.d is Configured Correctly
+Rule	xccdf_org.ssgproject.content_rule_rootfiles_configured
+Result	fail
+
+Title	Disable the Automounter
+Rule	xccdf_org.ssgproject.content_rule_service_autofs_disabled
+Result	notapplicable
+
+Title	Disable Modprobe Loading of USB Storage Driver
+Rule	xccdf_org.ssgproject.content_rule_kernel_module_usb-storage_disabled
+Result	fail
+
+Title	Add nosuid Option to /boot/efi
+Rule	xccdf_org.ssgproject.content_rule_mount_option_boot_efi_nosuid
+Result	fail
+
+Title	Add nodev Option to /boot
+Rule	xccdf_org.ssgproject.content_rule_mount_option_boot_nodev
+Result	fail
+
+Title	Add nosuid Option to /boot
+Rule	xccdf_org.ssgproject.content_rule_mount_option_boot_nosuid
+Result	fail
+
+Title	Add nodev Option to /dev/shm
+Rule	xccdf_org.ssgproject.content_rule_mount_option_dev_shm_nodev
+Result	fail
+
+Title	Add noexec Option to /dev/shm
+Rule	xccdf_org.ssgproject.content_rule_mount_option_dev_shm_noexec
+Result	fail
+
+Title	Add nosuid Option to /dev/shm
+Rule	xccdf_org.ssgproject.content_rule_mount_option_dev_shm_nosuid
+Result	fail
+
+Title	Add nodev Option to /home
+Rule	xccdf_org.ssgproject.content_rule_mount_option_home_nodev
+Result	notapplicable
+
+Title	Add noexec Option to /home
+Rule	xccdf_org.ssgproject.content_rule_mount_option_home_noexec
+Result	pass
+
+Title	Add nosuid Option to /home
+Rule	xccdf_org.ssgproject.content_rule_mount_option_home_nosuid
+Result	notapplicable
+
+Title	Add nodev Option to Non-Root Local Partitions
+Rule	xccdf_org.ssgproject.content_rule_mount_option_nodev_nonroot_local_partitions
+Result	pass
+
+Title	Add nodev Option to /tmp
+Rule	xccdf_org.ssgproject.content_rule_mount_option_tmp_nodev
+Result	notapplicable
+
+Title	Add noexec Option to /tmp
+Rule	xccdf_org.ssgproject.content_rule_mount_option_tmp_noexec
+Result	notapplicable
+
+Title	Add nosuid Option to /tmp
+Rule	xccdf_org.ssgproject.content_rule_mount_option_tmp_nosuid
+Result	notapplicable
+
+Title	Add nodev Option to /var/log/audit
+Rule	xccdf_org.ssgproject.content_rule_mount_option_var_log_audit_nodev
+Result	notapplicable
+
+Title	Add noexec Option to /var/log/audit
+Rule	xccdf_org.ssgproject.content_rule_mount_option_var_log_audit_noexec
+Result	notapplicable
+
+Title	Add nosuid Option to /var/log/audit
+Rule	xccdf_org.ssgproject.content_rule_mount_option_var_log_audit_nosuid
+Result	notapplicable
+
+Title	Add nodev Option to /var/log
+Rule	xccdf_org.ssgproject.content_rule_mount_option_var_log_nodev
+Result	notapplicable
+
+Title	Add noexec Option to /var/log
+Rule	xccdf_org.ssgproject.content_rule_mount_option_var_log_noexec
+Result	notapplicable
+
+Title	Add nosuid Option to /var/log
+Rule	xccdf_org.ssgproject.content_rule_mount_option_var_log_nosuid
+Result	notapplicable
+
+Title	Add nodev Option to /var
+Rule	xccdf_org.ssgproject.content_rule_mount_option_var_nodev
+Result	notapplicable
+
+Title	Add nodev Option to /var/tmp
+Rule	xccdf_org.ssgproject.content_rule_mount_option_var_tmp_nodev
+Result	notapplicable
+
+Title	Add noexec Option to /var/tmp
+Rule	xccdf_org.ssgproject.content_rule_mount_option_var_tmp_noexec
+Result	notapplicable
+
+Title	Add nosuid Option to /var/tmp
+Rule	xccdf_org.ssgproject.content_rule_mount_option_var_tmp_nosuid
+Result	notapplicable
+
+Title	Disable storing core dumps
+Rule	xccdf_org.ssgproject.content_rule_sysctl_kernel_core_pattern
+Result	fail
+
+Title	Restrict Access to Kernel Message Buffer
+Rule	xccdf_org.ssgproject.content_rule_sysctl_kernel_dmesg_restrict
+Result	fail
+
+Title	Disable Kernel Image Loading
+Rule	xccdf_org.ssgproject.content_rule_sysctl_kernel_kexec_load_disabled
+Result	fail
+
+Title	Disallow kernel profiling by unprivileged users
+Rule	xccdf_org.ssgproject.content_rule_sysctl_kernel_perf_event_paranoid
+Result	fail
+
+Title	Disable Access to Network bpf() Syscall From Unprivileged Processes
+Rule	xccdf_org.ssgproject.content_rule_sysctl_kernel_unprivileged_bpf_disabled
+Result	fail
+
+Title	Restrict usage of ptrace to descendant processes
+Rule	xccdf_org.ssgproject.content_rule_sysctl_kernel_yama_ptrace_scope
+Result	fail
+
+Title	Harden the operation of the BPF just-in-time compiler
+Rule	xccdf_org.ssgproject.content_rule_sysctl_net_core_bpf_jit_harden
+Result	fail
+
+Title	Disable core dump backtraces
+Rule	xccdf_org.ssgproject.content_rule_coredump_disable_backtraces
+Result	fail
+
+Title	Enable ExecShield via sysctl
+Rule	xccdf_org.ssgproject.content_rule_sysctl_kernel_exec_shield
+Result	notapplicable
+
+Title	Restrict Exposed Kernel Pointer Addresses Access
+Rule	xccdf_org.ssgproject.content_rule_sysctl_kernel_kptr_restrict
+Result	pass
+
+Title	Enable Randomized Layout of Virtual Address Space
+Rule	xccdf_org.ssgproject.content_rule_sysctl_kernel_randomize_va_space
+Result	fail
+
+Title	Enable NX or XD Support in the BIOS
+Rule	xccdf_org.ssgproject.content_rule_bios_enable_execution_restrictions
+Result	notapplicable
+
+Title	Enable page allocator poisoning
+Rule	xccdf_org.ssgproject.content_rule_grub2_page_poison_argument
+Result	fail
+
+Title	Install policycoreutils-python-utils package
+Rule	xccdf_org.ssgproject.content_rule_package_policycoreutils-python-utils_installed
+Result	fail
+
+Title	Install policycoreutils Package
+Rule	xccdf_org.ssgproject.content_rule_package_policycoreutils_installed
+Result	pass
+
+Title	Ensure No Device Files are Unlabeled by SELinux
+Rule	xccdf_org.ssgproject.content_rule_selinux_all_devicefiles_labeled
+Result	pass
+
+Title	Elevate The SELinux Context When An Administrator Calls The Sudo Command
+Rule	xccdf_org.ssgproject.content_rule_selinux_context_elevation_for_sudo
+Result	fail
+
+Title	Configure SELinux Policy
+Rule	xccdf_org.ssgproject.content_rule_selinux_policytype
+Result	pass
+
+Title	Ensure SELinux State is Enforcing
+Rule	xccdf_org.ssgproject.content_rule_selinux_state
+Result	pass
+
+Title	Disable KDump Kernel Crash Analyzer (kdump)
+Rule	xccdf_org.ssgproject.content_rule_service_kdump_disabled
+Result	fail
+
+Title	Install the cron service
+Rule	xccdf_org.ssgproject.content_rule_package_cron_installed
+Result	pass
+
+Title	Verify Group Who Owns cron.d
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_cron_d
+Result	pass
+
+Title	Verify Group Who Owns cron.daily
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_cron_daily
+Result	pass
+
+Title	Verify Group Who Owns cron.deny
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_cron_deny
+Result	pass
+
+Title	Verify Group Who Owns cron.hourly
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_cron_hourly
+Result	pass
+
+Title	Verify Group Who Owns cron.monthly
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_cron_monthly
+Result	pass
+
+Title	Verify Group Who Owns cron.weekly
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_cron_weekly
+Result	pass
+
+Title	Verify Group Who Owns Crontab
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_crontab
+Result	pass
+
+Title	Verify Owner on cron.d
+Rule	xccdf_org.ssgproject.content_rule_file_owner_cron_d
+Result	pass
+
+Title	Verify Owner on cron.daily
+Rule	xccdf_org.ssgproject.content_rule_file_owner_cron_daily
+Result	pass
+
+Title	Verify Owner on cron.deny
+Rule	xccdf_org.ssgproject.content_rule_file_owner_cron_deny
+Result	pass
+
+Title	Verify Owner on cron.hourly
+Rule	xccdf_org.ssgproject.content_rule_file_owner_cron_hourly
+Result	pass
+
+Title	Verify Owner on cron.monthly
+Rule	xccdf_org.ssgproject.content_rule_file_owner_cron_monthly
+Result	pass
+
+Title	Verify Owner on cron.weekly
+Rule	xccdf_org.ssgproject.content_rule_file_owner_cron_weekly
+Result	pass
+
+Title	Verify Owner on crontab
+Rule	xccdf_org.ssgproject.content_rule_file_owner_crontab
+Result	pass
+
+Title	Verify Permissions on Cron Configuration Files Are Not Modified
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_cron_not_modified
+Result	pass
+
+Title	Uninstall unbound Package
+Rule	xccdf_org.ssgproject.content_rule_package_unbound_removed
+Result	pass
+
+Title	Install fapolicyd Package
+Rule	xccdf_org.ssgproject.content_rule_package_fapolicyd_installed
+Result	fail
+
+Title	Enable the File Access Policy Service
+Rule	xccdf_org.ssgproject.content_rule_service_fapolicyd_enabled
+Result	fail
+
+Title	Configure Fapolicy Module to Employ a Deny-all, Permit-by-exception Policy to Allow the Execution of Authorized Software Programs.
+Rule	xccdf_org.ssgproject.content_rule_fapolicy_default_deny
+Result	fail
+
+Title	Uninstall vsftpd Package
+Rule	xccdf_org.ssgproject.content_rule_package_vsftpd_removed
+Result	pass
+
+Title	The Postfix package is installed
+Rule	xccdf_org.ssgproject.content_rule_package_postfix_installed
+Result	fail
+
+Title	The s-nail Package Is Installed
+Rule	xccdf_org.ssgproject.content_rule_package_s-nail_installed
+Result	fail
+
+Title	Configure System to Forward All Mail For The Root Account
+Rule	xccdf_org.ssgproject.content_rule_postfix_client_configure_mail_alias
+Result	fail
+
+Title	Configure System to Forward All Mail From Postmaster to The Root Account
+Rule	xccdf_org.ssgproject.content_rule_postfix_client_configure_mail_alias_postmaster
+Result	pass
+
+Title	Prevent Unrestricted Mail Relaying
+Rule	xccdf_org.ssgproject.content_rule_postfix_prevent_unrestricted_relay
+Result	notapplicable
+
+Title	Uninstall nfs-utils Package
+Rule	xccdf_org.ssgproject.content_rule_package_nfs-utils_removed
+Result	pass
+
+Title	Mount Remote Filesystems with Kerberos Security
+Rule	xccdf_org.ssgproject.content_rule_mount_option_krb_sec_remote_filesystems
+Result	notapplicable
+
+Title	Mount Remote Filesystems with nodev
+Rule	xccdf_org.ssgproject.content_rule_mount_option_nodev_remote_filesystems
+Result	notapplicable
+
+Title	Mount Remote Filesystems with noexec
+Rule	xccdf_org.ssgproject.content_rule_mount_option_noexec_remote_filesystems
+Result	notapplicable
+
+Title	Mount Remote Filesystems with nosuid
+Rule	xccdf_org.ssgproject.content_rule_mount_option_nosuid_remote_filesystems
+Result	notapplicable
+
+Title	The Chrony package is installed
+Rule	xccdf_org.ssgproject.content_rule_package_chrony_installed
+Result	pass
+
+Title	The Chronyd service is enabled
+Rule	xccdf_org.ssgproject.content_rule_service_chronyd_enabled
+Result	pass
+
+Title	A remote time server for Chrony is configured
+Rule	xccdf_org.ssgproject.content_rule_chronyd_specify_remote_server
+Result	pass
+
+Title	Disable chrony daemon from acting as server
+Rule	xccdf_org.ssgproject.content_rule_chronyd_client_only
+Result	fail
+
+Title	Disable network management of chrony daemon
+Rule	xccdf_org.ssgproject.content_rule_chronyd_no_chronyc_network
+Result	fail
+
+Title	Configure Time Service Maxpoll Interval
+Rule	xccdf_org.ssgproject.content_rule_chronyd_or_ntpd_set_maxpoll
+Result	fail
+
+Title	Ensure Chrony is only configured with the server directive
+Rule	xccdf_org.ssgproject.content_rule_chronyd_server_directive
+Result	fail
+
+Title	Remove Host-Based Authentication Files
+Rule	xccdf_org.ssgproject.content_rule_no_host_based_files
+Result	pass
+
+Title	Remove User Host-Based Authentication Files
+Rule	xccdf_org.ssgproject.content_rule_no_user_host_based_files
+Result	pass
+
+Title	Uninstall telnet-server Package
+Rule	xccdf_org.ssgproject.content_rule_package_telnet-server_removed
+Result	pass
+
+Title	Remove tftp Daemon
+Rule	xccdf_org.ssgproject.content_rule_package_tftp_removed
+Result	pass
+
+Title	Ensure tftp systemd Service Uses Secure Mode
+Rule	xccdf_org.ssgproject.content_rule_tftp_uses_secure_mode_systemd
+Result	notapplicable
+
+Title	Install OpenSSH client software
+Rule	xccdf_org.ssgproject.content_rule_package_openssh-clients_installed
+Result	pass
+
+Title	Install the OpenSSH Server Package
+Rule	xccdf_org.ssgproject.content_rule_package_openssh-server_installed
+Result	pass
+
+Title	Enable the OpenSSH Service
+Rule	xccdf_org.ssgproject.content_rule_service_sshd_enabled
+Result	pass
+
+Title	Verify Group Who Owns SSH Server Configuration Files
+Rule	xccdf_org.ssgproject.content_rule_directory_groupowner_sshd_config_d
+Result	pass
+
+Title	Verify Owner on SSH Server Configuration Files
+Rule	xccdf_org.ssgproject.content_rule_directory_owner_sshd_config_d
+Result	pass
+
+Title	Verify Group Who Owns SSH Server config file
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_sshd_config
+Result	pass
+
+Title	Verify Group Who Owns SSH Server Configuration Files
+Rule	xccdf_org.ssgproject.content_rule_file_groupowner_sshd_drop_in_config
+Result	pass
+
+Title	Verify Owner on SSH Server config file
+Rule	xccdf_org.ssgproject.content_rule_file_owner_sshd_config
+Result	pass
+
+Title	Verify Owner on SSH Server Configuration Files
+Rule	xccdf_org.ssgproject.content_rule_file_owner_sshd_drop_in_config
+Result	pass
+
+Title	Verify Permissions on SSH Server Configuration Files Are Not Modified
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_sshd_config_not_modified
+Result	pass
+
+Title	Verify Permissions on SSH Server Private *_key Key Files
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_sshd_private_key
+Result	pass
+
+Title	Verify Permissions on SSH Server Public *.pub Key Files
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_sshd_pub_key
+Result	pass
+
+Title	Verify the SSH Private Key Files Have a Passcode
+Rule	xccdf_org.ssgproject.content_rule_ssh_keys_passphrase_protected
+Result	notchecked
+
+Title	Set SSH Client Alive Count Max
+Rule	xccdf_org.ssgproject.content_rule_sshd_set_keepalive
+Result	fail
+
+Title	Set SSH Client Alive Interval
+Rule	xccdf_org.ssgproject.content_rule_sshd_set_idle_timeout
+Result	fail
+
+Title	Disable Host-Based Authentication
+Rule	xccdf_org.ssgproject.content_rule_disable_host_auth
+Result	fail
+
+Title	Enable SSH Server firewalld Firewall Exception
+Rule	xccdf_org.ssgproject.content_rule_firewalld_sshd_port_enabled
+Result	pass
+
+Title	Disable SSH Access via Empty Passwords
+Rule	xccdf_org.ssgproject.content_rule_sshd_disable_empty_passwords
+Result	fail
+
+Title	Disable GSSAPI Authentication
+Rule	xccdf_org.ssgproject.content_rule_sshd_disable_gssapi_auth
+Result	fail
+
+Title	Disable Kerberos Authentication
+Rule	xccdf_org.ssgproject.content_rule_sshd_disable_kerb_auth
+Result	fail
+
+Title	Disable SSH Support for .rhosts Files
+Rule	xccdf_org.ssgproject.content_rule_sshd_disable_rhosts
+Result	fail
+
+Title	Disable SSH Root Login
+Rule	xccdf_org.ssgproject.content_rule_sshd_disable_root_login
+Result	fail
+
+Title	Disable SSH Support for User Known Hosts
+Rule	xccdf_org.ssgproject.content_rule_sshd_disable_user_known_hosts
+Result	fail
+
+Title	Disable X11 Forwarding
+Rule	xccdf_org.ssgproject.content_rule_sshd_disable_x11_forwarding
+Result	fail
+
+Title	Do Not Allow SSH Environment Options
+Rule	xccdf_org.ssgproject.content_rule_sshd_do_not_permit_user_env
+Result	fail
+
+Title	Enable PAM
+Rule	xccdf_org.ssgproject.content_rule_sshd_enable_pam
+Result	pass
+
+Title	Enable Public Key Authentication
+Rule	xccdf_org.ssgproject.content_rule_sshd_enable_pubkey_auth
+Result	fail
+
+Title	Enable Use of Strict Mode Checking
+Rule	xccdf_org.ssgproject.content_rule_sshd_enable_strictmodes
+Result	fail
+
+Title	Enable SSH Warning Banner
+Rule	xccdf_org.ssgproject.content_rule_sshd_enable_warning_banner
+Result	fail
+
+Title	Enable SSH Print Last Log
+Rule	xccdf_org.ssgproject.content_rule_sshd_print_last_log
+Result	fail
+
+Title	Force frequent session key renegotiation
+Rule	xccdf_org.ssgproject.content_rule_sshd_rekey_limit
+Result	fail
+
+Title	Set SSH Daemon LogLevel to VERBOSE
+Rule	xccdf_org.ssgproject.content_rule_sshd_set_loglevel_verbose
+Result	fail
+
+Title	Prevent remote hosts from connecting to the proxy display
+Rule	xccdf_org.ssgproject.content_rule_sshd_x11_use_localhost
+Result	fail
+
+Title	Certificate status checking in SSSD
+Rule	xccdf_org.ssgproject.content_rule_sssd_certificate_verification
+Result	fail
+
+Title	Enable Certmap in SSSD
+Rule	xccdf_org.ssgproject.content_rule_sssd_enable_certmap
+Result	fail
+
+Title	Enable Smartcards in SSSD
+Rule	xccdf_org.ssgproject.content_rule_sssd_enable_smartcards
+Result	fail
+
+Title	SSSD Has a Correct Trust Anchor
+Rule	xccdf_org.ssgproject.content_rule_sssd_has_trust_anchor
+Result	notchecked
+
+Title	Configure SSSD to Expire Offline Credentials
+Rule	xccdf_org.ssgproject.content_rule_sssd_offline_cred_expiration
+Result	pass
+
+Title	Install usbguard Package
+Rule	xccdf_org.ssgproject.content_rule_package_usbguard_installed
+Result	fail
+
+Title	Enable the USBGuard Service
+Rule	xccdf_org.ssgproject.content_rule_service_usbguard_enabled
+Result	fail
+
+Title	Log USBGuard daemon audit events using Linux Audit
+Rule	xccdf_org.ssgproject.content_rule_configure_usbguard_auditbackend
+Result	notapplicable
+
+Title	Generate USBGuard Policy
+Rule	xccdf_org.ssgproject.content_rule_usbguard_generate_policy
+Result	fail
+
+Title	Disable Graphical Environment Startup By Setting Default Target
+Rule	xccdf_org.ssgproject.content_rule_xwindows_runlevel_target
+Result	pass
+
+Title	Install audispd-plugins Package
+Rule	xccdf_org.ssgproject.content_rule_package_audispd-plugins_installed
+Result	fail
+
+Title	Ensure the audit Subsystem is Installed
+Rule	xccdf_org.ssgproject.content_rule_package_audit_installed
+Result	pass
+
+Title	Enable auditd Service
+Rule	xccdf_org.ssgproject.content_rule_service_auditd_enabled
+Result	pass
+
+Title	Enable Auditing for Processes Which Start Prior to the Audit Daemon
+Rule	xccdf_org.ssgproject.content_rule_grub2_audit_argument
+Result	fail
+
+Title	Extend Audit Backlog Limit for the Audit Daemon
+Rule	xccdf_org.ssgproject.content_rule_grub2_audit_backlog_limit_argument
+Result	fail
+
+Title	Make the auditd Configuration Immutable
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_immutable
+Result	fail
+
+Title	Ensure auditd Collects Information on Exporting to Media (successful)
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_media_export
+Result	fail
+
+Title	Ensure auditd Collects System Administrator Actions - /etc/sudoers
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_sudoers
+Result	fail
+
+Title	Ensure auditd Collects System Administrator Actions - /etc/sudoers.d/
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_sudoers_d
+Result	fail
+
+Title	Record Events When Privileged Executables Are Run
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_suid_privilege_function
+Result	fail
+
+Title	Shutdown System When Auditing Failures Occur
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_system_shutdown
+Result	fail
+
+Title	Record Events that Modify User/Group Information - /etc/group
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_usergroup_modification_group
+Result	fail
+
+Title	Record Events that Modify User/Group Information - /etc/gshadow
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_usergroup_modification_gshadow
+Result	fail
+
+Title	Record Events that Modify User/Group Information - /etc/security/opasswd
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_usergroup_modification_opasswd
+Result	fail
+
+Title	Record Events that Modify User/Group Information - /etc/passwd
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_usergroup_modification_passwd
+Result	fail
+
+Title	Record Events that Modify User/Group Information - /etc/shadow
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_usergroup_modification_shadow
+Result	fail
+
+Title	System Audit Directories Must Be Owned By Root
+Rule	xccdf_org.ssgproject.content_rule_directory_ownership_var_log_audit
+Result	pass
+
+Title	System Audit Logs Must Have Mode 0750 or Less Permissive
+Rule	xccdf_org.ssgproject.content_rule_directory_permissions_var_log_audit
+Result	pass
+
+Title	System Audit Logs Must Be Group Owned By Root
+Rule	xccdf_org.ssgproject.content_rule_file_group_ownership_var_log_audit
+Result	pass
+
+Title	Audit Configuration Files Must Be Owned By Group root
+Rule	xccdf_org.ssgproject.content_rule_file_groupownership_audit_configuration
+Result	pass
+
+Title	Audit Configuration Files Must Be Owned By Root
+Rule	xccdf_org.ssgproject.content_rule_file_ownership_audit_configuration
+Result	pass
+
+Title	System Audit Logs Must Be Owned By Root
+Rule	xccdf_org.ssgproject.content_rule_file_ownership_var_log_audit_stig
+Result	pass
+
+Title	System Audit Logs Must Have Mode 0640 or Less Permissive
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_var_log_audit
+Result	pass
+
+Title	Record Events that Modify the System's Discretionary Access Controls - chmod
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_dac_modification_chmod
+Result	notapplicable
+
+Title	Record Events that Modify the System's Discretionary Access Controls - chown
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_dac_modification_chown
+Result	notapplicable
+
+Title	Record Events that Modify the System's Discretionary Access Controls - fchmod
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_dac_modification_fchmod
+Result	fail
+
+Title	Record Events that Modify the System's Discretionary Access Controls - fchmodat
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_dac_modification_fchmodat
+Result	fail
+
+Title	Record Events that Modify the System's Discretionary Access Controls - fchmodat2
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_dac_modification_fchmodat2
+Result	fail
+
+Title	Record Events that Modify the System's Discretionary Access Controls - fchown
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_dac_modification_fchown
+Result	fail
+
+Title	Record Events that Modify the System's Discretionary Access Controls - fchownat
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_dac_modification_fchownat
+Result	fail
+
+Title	Record Events that Modify the System's Discretionary Access Controls - fremovexattr
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_dac_modification_fremovexattr
+Result	fail
+
+Title	Record Events that Modify the System's Discretionary Access Controls - fsetxattr
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_dac_modification_fsetxattr
+Result	fail
+
+Title	Record Events that Modify the System's Discretionary Access Controls - lchown
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_dac_modification_lchown
+Result	notapplicable
+
+Title	Record Events that Modify the System's Discretionary Access Controls - lremovexattr
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_dac_modification_lremovexattr
+Result	fail
+
+Title	Record Events that Modify the System's Discretionary Access Controls - lsetxattr
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_dac_modification_lsetxattr
+Result	fail
+
+Title	Record Events that Modify the System's Discretionary Access Controls - removexattr
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_dac_modification_removexattr
+Result	fail
+
+Title	Record Events that Modify the System's Discretionary Access Controls - setxattr
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_dac_modification_setxattr
+Result	fail
+
+Title	Record Events that Modify the System's Discretionary Access Controls - umount
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_dac_modification_umount
+Result	notapplicable
+
+Title	Record Events that Modify the System's Discretionary Access Controls - umount2
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_dac_modification_umount2
+Result	fail
+
+Title	Record Any Attempts to Run chacl
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_execution_chacl
+Result	fail
+
+Title	Record Any Attempts to Run setfacl
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_execution_setfacl
+Result	fail
+
+Title	Record Any Attempts to Run chcon
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_execution_chcon
+Result	fail
+
+Title	Record Any Attempts to Run semanage
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_execution_semanage
+Result	fail
+
+Title	Record Any Attempts to Run setfiles
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_execution_setfiles
+Result	fail
+
+Title	Record Any Attempts to Run setsebool
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_execution_setsebool
+Result	fail
+
+Title	Ensure auditd Collects File Deletion Events by User - rename
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_file_deletion_events_rename
+Result	notapplicable
+
+Title	Ensure auditd Collects File Deletion Events by User - renameat
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_file_deletion_events_renameat
+Result	fail
+
+Title	Ensure auditd Collects File Deletion Events by User - renameat2
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_file_deletion_events_renameat2
+Result	fail
+
+Title	Ensure auditd Collects File Deletion Events by User - rmdir
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_file_deletion_events_rmdir
+Result	notapplicable
+
+Title	Ensure auditd Collects File Deletion Events by User - unlink
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_file_deletion_events_unlink
+Result	notapplicable
+
+Title	Ensure auditd Collects File Deletion Events by User - unlinkat
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_file_deletion_events_unlinkat
+Result	fail
+
+Title	Record Unsuccessful Access Attempts to Files - creat
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_unsuccessful_file_modification_creat
+Result	notapplicable
+
+Title	Record Unsuccessful Access Attempts to Files - ftruncate
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_unsuccessful_file_modification_ftruncate
+Result	fail
+
+Title	Record Unsuccessful Access Attempts to Files - open
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_unsuccessful_file_modification_open
+Result	notapplicable
+
+Title	Record Unsuccessful Access Attempts to Files - open_by_handle_at
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_unsuccessful_file_modification_open_by_handle_at
+Result	fail
+
+Title	Record Unsuccessful Access Attempts to Files - openat
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_unsuccessful_file_modification_openat
+Result	fail
+
+Title	Record Unsuccessful Access Attempts to Files - truncate
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_unsuccessful_file_modification_truncate
+Result	fail
+
+Title	Ensure auditd Collects Information on Kernel Module Unloading - delete_module
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_kernel_module_loading_delete
+Result	fail
+
+Title	Ensure auditd Collects Information on Kernel Module Loading and Unloading - finit_module
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_kernel_module_loading_finit
+Result	fail
+
+Title	Ensure auditd Collects Information on Kernel Module Loading - init_module
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_kernel_module_loading_init
+Result	fail
+
+Title	Record Attempts to Alter Logon and Logout Events - faillock
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_login_events_faillock
+Result	fail
+
+Title	Record Attempts to Alter Logon and Logout Events - lastlog
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_login_events_lastlog
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - init
+Rule	xccdf_org.ssgproject.content_rule_audit_privileged_commands_init
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - poweroff
+Rule	xccdf_org.ssgproject.content_rule_audit_privileged_commands_poweroff
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - reboot
+Rule	xccdf_org.ssgproject.content_rule_audit_privileged_commands_reboot
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - shutdown
+Rule	xccdf_org.ssgproject.content_rule_audit_privileged_commands_shutdown
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - chage
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_chage
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - chsh
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_chsh
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - crontab
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_crontab
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - gpasswd
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_gpasswd
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - kmod
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_kmod
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - newgrp
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_newgrp
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - pam_timestamp_check
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_pam_timestamp_check
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - passwd
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_passwd
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - postdrop
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_postdrop
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - postqueue
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_postqueue
+Result	fail
+
+Title	Record Any Attempts to Run ssh-agent
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_ssh_agent
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - ssh-keysign
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_ssh_keysign
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - su
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_su
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - sudo
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_sudo
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - sudoedit
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_sudoedit
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - umount
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_umount
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - unix_chkpwd
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_unix_chkpwd
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - unix_update
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_unix_update
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - useradd
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_useradd
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - userhelper
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_userhelper
+Result	fail
+
+Title	Ensure auditd Collects Information on the Use of Privileged Commands - usermod
+Rule	xccdf_org.ssgproject.content_rule_audit_rules_privileged_commands_usermod
+Result	fail
+
+Title	Configure a Sufficiently Large Partition for Audit Logs
+Rule	xccdf_org.ssgproject.content_rule_auditd_audispd_configure_sufficiently_large_partition
+Result	notchecked
+
+Title	Configure auditd mail_acct Action on Low Disk Space
+Rule	xccdf_org.ssgproject.content_rule_auditd_data_retention_action_mail_acct
+Result	pass
+
+Title	Configure auditd admin_space_left Action on Low Disk Space
+Rule	xccdf_org.ssgproject.content_rule_auditd_data_retention_admin_space_left_action
+Result	fail
+
+Title	Configure auditd admin_space_left on Low Disk Space
+Rule	xccdf_org.ssgproject.content_rule_auditd_data_retention_admin_space_left_percentage
+Result	fail
+
+Title	Configure auditd space_left Action on Low Disk Space
+Rule	xccdf_org.ssgproject.content_rule_auditd_data_retention_space_left_action
+Result	fail
+
+Title	Configure auditd space_left on Low Disk Space
+Rule	xccdf_org.ssgproject.content_rule_auditd_data_retention_space_left_percentage
+Result	fail
+
+Title	Set number of records to cause an explicit flush to audit logs
+Rule	xccdf_org.ssgproject.content_rule_auditd_freq
+Result	fail
+
+Title	Include Local Events in Audit Logs
+Rule	xccdf_org.ssgproject.content_rule_auditd_local_events
+Result	pass
+
+Title	Resolve information before writing to audit logs
+Rule	xccdf_org.ssgproject.content_rule_auditd_log_format
+Result	pass
+
+Title	Set type of computer node name logging in audit logs
+Rule	xccdf_org.ssgproject.content_rule_auditd_name_format
+Result	fail
+
+Title	Appropriate Action Must be Setup When the Internal Audit Event Queue is Full
+Rule	xccdf_org.ssgproject.content_rule_auditd_overflow_action
+Result	pass
+
+Title	Write Audit Logs to the Disk
+Rule	xccdf_org.ssgproject.content_rule_auditd_write_logs
+Result	pass
+
+Title	Verify Permissions on /etc/audit/auditd.conf
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_etc_audit_auditd
+Result	pass
+
+Title	Verify Permissions on /etc/audit/rules.d/*.rules
+Rule	xccdf_org.ssgproject.content_rule_file_permissions_etc_audit_rulesd
+Result	pass
+
